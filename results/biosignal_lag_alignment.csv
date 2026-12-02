@@ -1,0 +1,13 @@
+channel_noise,method,local_signal_r2,common_drift_leak_r2,lag_rmse_sec
+0.10,Raw_Channels,0.359168,0.401962,1.028870
+0.10,Instant_Common_Sub,0.522616,0.002225,1.028870
+0.10,Lag_Aligned_Drift_Sub,0.530200,0.002378,1.028870
+0.35,Raw_Channels,0.341361,0.380883,1.004517
+0.35,Instant_Common_Sub,0.480794,0.001916,1.004517
+0.35,Lag_Aligned_Drift_Sub,0.482855,0.002280,1.004517
+0.65,Raw_Channels,0.301574,0.334823,0.981981
+0.65,Instant_Common_Sub,0.397491,0.001486,0.981981
+0.65,Lag_Aligned_Drift_Sub,0.397491,0.001486,0.981981
+1.00,Raw_Channels,0.246697,0.272004,0.981981
+1.00,Instant_Common_Sub,0.299519,0.001114,0.981981
+1.00,Lag_Aligned_Drift_Sub,0.299519,0.001114,0.981981
